@@ -4,6 +4,19 @@
   <congress_year>2026</congress_year>
   <votes>
     <vote>
+      <vote_number>00280</vote_number>
+      <vote_date>30-Nov</vote_date>
+      <issue>PN1272-13</issue>
+      <question>On the Nomination
+         </question>
+      <result>Confirmed</result>
+      <vote_tally>
+        <yeas>59</yeas>
+        <nays>36</nays>
+      </vote_tally>
+      <title>Confirmation: Kyle Frederick Reardon, of Alaska, to be U.S. District Judge for the District of Alaska</title>
+    </vote>
+    <vote>
       <vote_number>00279</vote_number>
       <vote_date>20-Nov</vote_date>
       <issue>PN1272-10</issue>
