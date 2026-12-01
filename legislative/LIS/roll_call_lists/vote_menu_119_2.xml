@@ -4,6 +4,19 @@
   <congress_year>2026</congress_year>
   <votes>
     <vote>
+      <vote_number>00282</vote_number>
+      <vote_date>01-Dec</vote_date>
+      <issue>PN1272-7</issue>
+      <question>On the Nomination
+         </question>
+      <result>Confirmed</result>
+      <vote_tally>
+        <yeas>52</yeas>
+        <nays>46</nays>
+      </vote_tally>
+      <title>Confirmation: Robert E. Long, Jr., of Florida, to be U.S. District Judge for the Middle District of Florida</title>
+    </vote>
+    <vote>
       <vote_number>00281</vote_number>
       <vote_date>01-Dec</vote_date>
       <issue>PN1272-3</issue>
