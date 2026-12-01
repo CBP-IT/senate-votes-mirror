@@ -4,6 +4,19 @@
   <congress_year>2026</congress_year>
   <votes>
     <vote>
+      <vote_number>00281</vote_number>
+      <vote_date>01-Dec</vote_date>
+      <issue>PN1272-3</issue>
+      <question>On the Nomination
+         </question>
+      <result>Confirmed</result>
+      <vote_tally>
+        <yeas>53</yeas>
+        <nays>46</nays>
+      </vote_tally>
+      <title>Confirmation: Daniel Lewis Ballou, of Kentucky, to be District Judge for the Eastern District of Kentucky</title>
+    </vote>
+    <vote>
       <vote_number>00280</vote_number>
       <vote_date>30-Nov</vote_date>
       <issue>PN1272-13</issue>
