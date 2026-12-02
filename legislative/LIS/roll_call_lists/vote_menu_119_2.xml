@@ -4,6 +4,19 @@
   <congress_year>2026</congress_year>
   <votes>
     <vote>
+      <vote_number>00284</vote_number>
+      <vote_date>02-Dec</vote_date>
+      <issue>PN1272-10</issue>
+      <question>On the Nomination
+         </question>
+      <result>Confirmed</result>
+      <vote_tally>
+        <yeas>52</yeas>
+        <nays>45</nays>
+      </vote_tally>
+      <title>Confirmation: Jesus A. Osete, of Missouri, to be U.S. District Judge for the Western District of Missouri</title>
+    </vote>
+    <vote>
       <vote_number>00283</vote_number>
       <vote_date>02-Dec</vote_date>
       <issue>PN1272-8</issue>
