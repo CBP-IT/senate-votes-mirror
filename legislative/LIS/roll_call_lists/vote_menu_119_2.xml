@@ -4,6 +4,19 @@
   <congress_year>2026</congress_year>
   <votes>
     <vote>
+      <vote_number>00283</vote_number>
+      <vote_date>02-Dec</vote_date>
+      <issue>PN1272-8</issue>
+      <question>On the Nomination
+         </question>
+      <result>Confirmed</result>
+      <vote_tally>
+        <yeas>56</yeas>
+        <nays>43</nays>
+      </vote_tally>
+      <title>Confirmation: Peter M. Mansfield, of Louisiana, to be U.S. District Judge for the Eastern District of Louisiana</title>
+    </vote>
+    <vote>
       <vote_number>00282</vote_number>
       <vote_date>01-Dec</vote_date>
       <issue>PN1272-7</issue>
