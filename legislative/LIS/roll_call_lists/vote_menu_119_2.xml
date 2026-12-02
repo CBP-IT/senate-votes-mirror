@@ -4,6 +4,19 @@
   <congress_year>2026</congress_year>
   <votes>
     <vote>
+      <vote_number>00285</vote_number>
+      <vote_date>02-Dec</vote_date>
+      <issue>S.J.Res. 213</issue>
+      <question>On the Motion to Proceed
+         </question>
+      <result>Rejected</result>
+      <vote_tally>
+        <yeas>46</yeas>
+        <nays>52</nays>
+      </vote_tally>
+      <title>Motion to Proceed to S. J. Res. 213; A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by U.S. Immigration and Customs Enforcement of the Department of Homeland Security relating to "Establishing a Fixed Time Period of Admission and an Extension of Stay Procedure for Nonimmigrant Academic Students, Exchange Visitors, and Representatives of Foreign Information Media".</title>
+    </vote>
+    <vote>
       <vote_number>00284</vote_number>
       <vote_date>02-Dec</vote_date>
       <issue>PN1272-10</issue>
