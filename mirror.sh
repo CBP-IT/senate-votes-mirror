@@ -5,7 +5,8 @@
 #
 # Polite by design: it reads the vote list for the current Congress (2 small files), then
 # fetches only votes it doesn't have yet, one at a time, 2 seconds apart, at most MAX per run.
-# It also copies the Senate's floor schedule box (one small page: its next day in session).
+# It also copies the Senate's floor schedule box (one small page: its next day in session) and
+# the daily floor activity files for the last few days (4 small XML files).
 set -uo pipefail
 MAX=${MAX:-150}
 GAP=${GAP:-2}
@@ -62,4 +63,12 @@ if get "https://www.senate.gov/$sched" "$sched.new" 'id="proceedings_schedule"';
 else
   rm -f "$sched.new"
 fi
+# The Senate's floor activity file for each of the last 4 days: every bill, amendment and
+# nomination it acted on, with the result (voice votes and unanimous consent included). The file
+# for a day appears the next morning and can be corrected after, so recent days are read again.
+for back in 0 1 2 3; do
+  d=$(date -u -d "-$back day" +%m_%d_%Y)
+  fa="legislative/LIS/floor_activity/${d}_Senate_Floor.xml"
+  get "https://www.senate.gov/$fa" "$fa.new" "<daily_senate_floor_activity" && mv "$fa.new" "$fa" || rm -f "$fa.new"
+done
 date -u +%FT%TZ > last-checked.txt

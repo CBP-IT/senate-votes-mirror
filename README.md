@@ -7,7 +7,9 @@ A public copy of the U.S. Senate's roll-call vote files from
 A GitHub Actions job (`.github/workflows/mirror.yml`) runs `mirror.sh` every 10 minutes. It
 reads the current Congress's vote lists, fetches only votes it doesn't have yet, one file every
 2 seconds, and commits them. Each run it also copies the Senate's floor schedule box
-(`legislative/schedule/floor_schedule.htm`, the plan for its next day in session). The files are
+(`legislative/schedule/floor_schedule.htm`, the plan for its next day in session) and the
+Senate's daily floor activity files for the last 4 days
+(`legislative/LIS/floor_activity/MM_DD_YYYY_Senate_Floor.xml`, everything it acted on that day). The files are
 the Senate's public record, unchanged.
 
 **Why it exists:** senate.gov turns away requests from Capitol SITREP's server (in Europe) and
