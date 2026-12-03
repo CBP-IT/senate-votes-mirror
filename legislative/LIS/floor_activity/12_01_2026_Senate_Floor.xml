@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?><daily_senate_floor_activity><congress>119</congress><session>2</session><title>Today's Senate Floor Activity</title><date>Tuesday, December 1, 2026</date><date_iso_8601>2026-12-01</date_iso_8601><intro_text>The President pro tempore called the Senate to order at 12 
+noon, the Chaplain offered a prayer, and the President pro tempore led 
+the Senate in reciting the Pledge of Allegiance to the Flag of the United
+States of America.</intro_text><section type="journal">
+<section_title>The Journal</section_title>
+<content>Pursuant to the order of yesterday, the Journal of the 
+proceedings of the Senate was deemed approved to date. </content>
+
+</section><section type="procedures_dispensed_with">
+<section_title>Certain Procedures Dispensed With</section_title>
+<content>Pursuant to the order of yesterday,
+the morning hour being deemed expired, and the times for the recognition 
+of the two leaders being reserved.</content>
+</section><section type="morning_business">
+<section_title>Transaction of Morning Business</section_title>
+<content>The following transactions of morning business occurred on today
+.</content>
+</section><section type="legislative_business">
+<section_title>Legislative Business (Tuesday, December  
+1)</section_title>
+<document>
+<docnum> H.R. 1155</docnum> 
+<document_prefix>HR</document_prefix> 
+<document_num>1155</document_num> 
+<sponsor_name>Rep. Malliotakis</sponsor_name> 
+<document_title><![CDATA[A bill to amend the Internal Revenue Code of 1986 
+to allow taxpayers to elect to receive certain replacement refunds 
+electronically.]]></document_title> 
+
+<document_status_text> 
+Senate Committee on Finance discharged by Unanimous Consent.
+</document_status_text>
+<document_status_text> 
+Passed Senate without amendment by Unanimous Consent.
+</document_status_text>
+</document>
+<document>
+<docnum> S. 4600</docnum> 
+<document_prefix>SN</document_prefix> 
+<document_num>4600</document_num> 
+<sponsor_name>Sen. Duckworth</sponsor_name> 
+<document_title><![CDATA[A bill to require a South China Sea diplomatic 
+engagement strategy, and for other purposes.]]></document_title> 
+
+
+<document_status_text> 
+The committee substitute withdrawn by Unanimous Consent.
+</document_status_text>
+<document_status_text> 
+Measure laid before Senate by unanimous consent.
+</document_status_text>
+<document_status_text> 
+Passed Senate with an amendment by Voice Vote.
+</document_status_text>
+
+<amendment>
+<document type="amendment_to_docnum">
+<docnum> S.Amdt. 7035</docnum> 
+<document_prefix>SA</document_prefix> 
+<document_num>7035</document_num> 
+<sponsor_name>Sen. Duckworth</sponsor_name> 
+<document_title><![CDATA[In the nature of a substitute.]]></document_title>
+<amendment_docnum>  Amendment to S. 4600</amendment_docnum>
+
+<amendment_status_text>
+Amendment SA 7035 proposed by Senator Moreno for Senator Duckworth.
+</amendment_status_text>
+<amendment_status_text>
+Amendment SA 7035 agreed to in Senate by Unanimous Consent.
+</amendment_status_text>
+</document>
+</amendment>
+</document>
+</section><section type="executive_business">
+<section_title>Executive Business (Tuesday, December  1)</section_title>
+<document>
+<docnum> PN1272-3</docnum> 
+<document_prefix>PN</document_prefix> 
+<document_num>1272-3</document_num> 
+
+<document_title><![CDATA[Daniel Lewis Ballou, of Kentucky, to be United 
+States District Judge for the Eastern District of 
+Kentucky]]></document_title> 
+
+<document_status_text> 
+Considered by Senate.
+</document_status_text>
+<document_status_text> 
+Confirmed by the Senate by Yea-Nay Vote. 53 - 46. Record Vote Number: 
+<vote_number>281</vote_number> 
+</document_status_text>
+</document>
+<document>
+<docnum> PN1272-7</docnum> 
+<document_prefix>PN</document_prefix> 
+<document_num>1272-7</document_num> 
+
+<document_title><![CDATA[Robert E. Long, Jr., of Florida, to be United 
+States District Judge for the Middle District of 
+Florida]]></document_title> 
+
+<document_status_text> 
+By unanimous consent agreement, vote 12/1/2026.
+</document_status_text>
+<document_status_text> 
+Considered by Senate.
+</document_status_text>
+<document_status_text> 
+Confirmed by the Senate by Yea-Nay Vote. 52 - 46. Record Vote Number: 
+<vote_number>282</vote_number> 
+</document_status_text>
+</document>
+</section><section type="adjournment">
+<section_title>Adjournment</section_title>
+<content>By unanimous consent, on the request of Mr. Moreno, at  
+9:44 p.m., the Senate adjourned, under its order of today, until 
+10 a.m. tomorrow.</content> 
+</section><last_updated>2026-12-02T09:49-05:00</last_updated></daily_senate_floor_activity>
