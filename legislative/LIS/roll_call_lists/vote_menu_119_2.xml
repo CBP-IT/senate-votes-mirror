@@ -4,6 +4,19 @@
   <congress_year>2026</congress_year>
   <votes>
     <vote>
+      <vote_number>00288</vote_number>
+      <vote_date>03-Dec</vote_date>
+      <issue>H.J.Res. 210</issue>
+      <question>On the Joint Resolution
+         </question>
+      <result>Passed</result>
+      <vote_tally>
+        <yeas>51</yeas>
+        <nays>46</nays>
+      </vote_tally>
+      <title>H.J. Res. 210; A joint resolution providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to "California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision".</title>
+    </vote>
+    <vote>
       <vote_number>00287</vote_number>
       <vote_date>02-Dec</vote_date>
       <issue>S.J.Res. 209</issue>
