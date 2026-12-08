@@ -4,6 +4,19 @@
   <congress_year>2026</congress_year>
   <votes>
     <vote>
+      <vote_number>00297</vote_number>
+      <vote_date>08-Dec</vote_date>
+      <issue>PN1272-16</issue>
+      <question>On the Cloture Motion
+         </question>
+      <result>Agreed to</result>
+      <vote_tally>
+        <yeas>53</yeas>
+        <nays>44</nays>
+      </vote_tally>
+      <title>Motion to Invoke Cloture: Zachary Paul West to be U.S. District Judge for the Eastern District of Oklahoma</title>
+    </vote>
+    <vote>
       <vote_number>00296</vote_number>
       <vote_date>08-Dec</vote_date>
       <issue>PN1272-11</issue>
