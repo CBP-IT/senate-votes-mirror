@@ -4,6 +4,19 @@
   <congress_year>2026</congress_year>
   <votes>
     <vote>
+      <vote_number>00294</vote_number>
+      <vote_date>07-Dec</vote_date>
+      <issue>S.Res. 979</issue>
+      <question>On the Resolution
+         </question>
+      <result>Agreed to</result>
+      <vote_tally>
+        <yeas>51</yeas>
+        <nays>43</nays>
+      </vote_tally>
+      <title>S.Res. 979; An executive resolution authorizing the en bloc consideration in Executive Session of certain nominations on the Executive Calendar.</title>
+    </vote>
+    <vote>
       <vote_number>00293</vote_number>
       <vote_date>03-Dec</vote_date>
       <issue>S.Res. 979</issue>
