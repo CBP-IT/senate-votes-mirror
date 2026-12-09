@@ -4,6 +4,19 @@
   <congress_year>2026</congress_year>
   <votes>
     <vote>
+      <vote_number>00298</vote_number>
+      <vote_date>08-Dec</vote_date>
+      <issue>S.J.Res. 221</issue>
+      <question>On the Motion to Proceed
+         </question>
+      <result>Rejected</result>
+      <vote_tally>
+        <yeas>49</yeas>
+        <nays>50</nays>
+      </vote_tally>
+      <title>Motion to Proceed to S.J.Res. 221; A joint resolution providing for congressional disapproval of the agreement for civilian nuclear cooperation between the United States and the Kingdom of Saudi Arabia pursuant to section 123 of the Atomic Energy Act of 1954.</title>
+    </vote>
+    <vote>
       <vote_number>00297</vote_number>
       <vote_date>08-Dec</vote_date>
       <issue>PN1272-16</issue>
