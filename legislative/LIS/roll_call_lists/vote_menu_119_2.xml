@@ -4,6 +4,19 @@
   <congress_year>2026</congress_year>
   <votes>
     <vote>
+      <vote_number>00301</vote_number>
+      <vote_date>10-Dec</vote_date>
+      <issue>PN1272-16</issue>
+      <question>On the Nomination
+         </question>
+      <result>Confirmed</result>
+      <vote_tally>
+        <yeas>51</yeas>
+        <nays>46</nays>
+      </vote_tally>
+      <title>Confirmation: Zachary Paul West, of Oklahoma, to be U.S. District Judge for the Eastern District of Oklahoma</title>
+    </vote>
+    <vote>
       <vote_number>00300</vote_number>
       <vote_date>09-Dec</vote_date>
       <issue>H.R. 2913</issue>
