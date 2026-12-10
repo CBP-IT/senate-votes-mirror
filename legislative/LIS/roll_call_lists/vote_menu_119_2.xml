@@ -4,6 +4,19 @@
   <congress_year>2026</congress_year>
   <votes>
     <vote>
+      <vote_number>00300</vote_number>
+      <vote_date>09-Dec</vote_date>
+      <issue>H.R. 2913</issue>
+      <question>On Cloture on the Motion to Proceed
+         </question>
+      <result>Rejected</result>
+      <vote_tally>
+        <yeas>45</yeas>
+        <nays>50</nays>
+      </vote_tally>
+      <title>Motion to Invoke Cloture on the Motion to Proceed to H.R. 2913; A bill to authorize support for Ukraine, and for other purposes.</title>
+    </vote>
+    <vote>
       <vote_number>00299</vote_number>
       <vote_date>09-Dec</vote_date>
       <issue>S.Con.Res. 40</issue>
