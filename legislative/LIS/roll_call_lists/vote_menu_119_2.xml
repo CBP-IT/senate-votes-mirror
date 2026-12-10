@@ -4,6 +4,19 @@
   <congress_year>2026</congress_year>
   <votes>
     <vote>
+      <vote_number>00302</vote_number>
+      <vote_date>10-Dec</vote_date>
+      <issue>S.Res. 932</issue>
+      <question>On the Motion to Discharge
+         </question>
+      <result>Rejected</result>
+      <vote_tally>
+        <yeas>46</yeas>
+        <nays>50</nays>
+      </vote_tally>
+      <title>Motion to Discharge S.Res. 932 from the Committee on Foreign Relations; A resolution requesting information on Venezuela's human rights practices pursuant to section 502B(c) of the Foreign Assistance Act of 1961.</title>
+    </vote>
+    <vote>
       <vote_number>00301</vote_number>
       <vote_date>10-Dec</vote_date>
       <issue>PN1272-16</issue>
