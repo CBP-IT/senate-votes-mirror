@@ -4,6 +4,19 @@
   <congress_year>2026</congress_year>
   <votes>
     <vote>
+      <vote_number>00303</vote_number>
+      <vote_date>11-Dec</vote_date>
+      <issue>H.R. 1520</issue>
+      <question>On the Cloture Motion
+         </question>
+      <result>Agreed to</result>
+      <vote_tally>
+        <yeas>85</yeas>
+        <nays>14</nays>
+      </vote_tally>
+      <title>Motion to Invoke Cloture: Motion to Concur in the House Amendment to the Senate Amendment to H.R. 1520; A bill to prohibit discrimination on the basis of mental or physical disability in cases of organ transplants.</title>
+    </vote>
+    <vote>
       <vote_number>00302</vote_number>
       <vote_date>10-Dec</vote_date>
       <issue>S.Res. 932</issue>
