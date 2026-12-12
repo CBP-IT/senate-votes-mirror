@@ -1,0 +1,672 @@
+<?xml version="1.0" encoding="UTF-8"?><daily_senate_floor_activity><congress>119</congress><session>2</session><title>Today's Senate Floor Activity</title><date>Friday, December 11, 2026</date><date_iso_8601>2026-12-11</date_iso_8601><intro_text>The President pro tempore called the Senate to order at 10 a
+.m., the Chaplain offered a prayer, and the President pro tempore led the
+Senate in reciting the Pledge of Allegiance to the Flag of the United 
+States of America.</intro_text><section type="journal">
+<section_title>The Journal</section_title>
+<content>Pursuant to the order of yesterday, the Journal of the 
+proceedings of the Senate was deemed approved to date. </content>
+
+</section><section type="procedures_dispensed_with">
+<section_title>Certain Procedures Dispensed With</section_title>
+<content>Pursuant to the order of yesterday,
+the morning hour being deemed expired, and the times for the recognition 
+of the two leaders being reserved.</content>
+</section><section type="morning_business">
+<section_title>Transaction of Morning Business</section_title>
+<content>The following transactions of morning business occurred on today
+.</content>
+</section><section type="legislative_business">
+<section_title>Legislative Business (Friday, December 11)</section_title>
+<document>
+<docnum> H.R. 152</docnum> 
+<document_prefix>HR</document_prefix> 
+<document_num>152</document_num> 
+<sponsor_name>Rep. Ezell</sponsor_name> 
+<document_title><![CDATA[A bill to amend the Disaster Recovery Reform Act 
+of 2018 to develop a study regarding streamlining and consolidating 
+information collection and preliminary damage assessments, and for other 
+purposes.]]></document_title> 
+<document_status_text> 
+Senate Committee on Homeland Security and Governmental Affairs discharged 
+by Unanimous Consent.
+</document_status_text>
+<document_status_text> 
+Passed Senate without amendment by Unanimous Consent.
+</document_status_text>
+</document>
+<document>
+<docnum> H.R. 226</docnum> 
+<document_prefix>HR</document_prefix> 
+<document_num>226</document_num> 
+<sponsor_name>Rep. Fleischmann</sponsor_name> 
+<document_title><![CDATA[A bill to take certain Federal lands in Tennessee 
+into trust for the benefit of the Eastern Band of Cherokee Indians
+.]]></document_title> 
+
+<document_status_text> 
+Passed Senate without amendment by Unanimous Consent.
+</document_status_text>
+</document>
+<document>
+<docnum> H.R. 1520</docnum> 
+<document_prefix>HR</document_prefix> 
+<document_num>1520</document_num> 
+<sponsor_name>Rep. Cammack</sponsor_name> 
+<document_title><![CDATA[A bill to prohibit discrimination on the basis of 
+mental or physical disability in cases of organ transplants
+.]]></document_title> 
+
+<document_status_text> 
+Cloture on the motion to concur in the House amendment to the Senate 
+amendment to H.R. 1520 invoked in Senate by Yea-Nay Vote. 85 - 14. Record 
+Vote Number: 
+<vote_number>303</vote_number> 
+</document_status_text>
+<document_status_text> 
+Considered by Senate.
+</document_status_text>
+<document_status_text> 
+Motion by Senator Thune to refer to Senate Committee on Appropriations with
+instructions to report back forthwith with the following amendment (SA 
+7053) fell when cloture was invoked on the motion to concur in the House 
+amendment to the Senate amendment to H.R. 1520 in Senate.
+</document_status_text>
+<document_status_text> 
+Point of order that Division I, section 101, of the measure, violates 
+section 306 of the Congressional Budget Act raised in Senate.
+</document_status_text>
+<document_status_text> 
+Motion to waive all applicable budgetary discipline with respect to the 
+measure made in Senate.
+</document_status_text>
+<document_status_text> 
+Motion to waive all applicable budgetary discipline with respect to the 
+measure (the motion to concur in the House amendment to the Senate 
+amendment to H.R. 1520) agreed to in Senate by Yea-Nay Vote. 70 - 25. 
+Record Vote Number: 
+<vote_number>304</vote_number> 
+</document_status_text>
+<document_status_text> 
+Motion to table the motion to concur in the House amendment to the Senate 
+amendment to H.R. 1520 with an amendment (SA 7051) agreed to in Senate by 
+Voice Vote.
+</document_status_text>
+<document_status_text> 
+Senate agreed to the House amendment to the Senate amendment to H.R. 1520 
+by Yea-Nay Vote. 82 - 14. Record Vote Number: 
+<vote_number>305</vote_number> 
+</document_status_text>
+<document_status_text> 
+Message on Senate action sent to the House.
+</document_status_text>
+
+<amendment>
+<document type="amendment_to_docnum">
+<docnum> S.Amdt. 7051</docnum> 
+<document_prefix>SA</document_prefix> 
+<document_num>7051</document_num> 
+<sponsor_name>Sen. Thune</sponsor_name> 
+<document_title><![CDATA[To improve the bill.]]></document_title> 
+<amendment_docnum>  Amendment to H.R. 1520</amendment_docnum>
+
+<amendment_status_text>
+Considered by Senate.
+</amendment_status_text>
+<amendment_status_text>
+SA 7051 fell when the motion to concur in the House amendment to the 
+Senate amendment to H.R. 1520 with an amendment (SA 7051) tabled.
+</amendment_status_text>
+</document>
+<document type="amendment_to_docnum">
+<docnum> S.Amdt. 7052</docnum> 
+<document_prefix>SA</document_prefix> 
+<document_num>7052</document_num> 
+<sponsor_name>Sen. Thune</sponsor_name> 
+<document_title><![CDATA[To improve the bill.]]></document_title> 
+<amendment_docnum> Amendment to S.Amdt. 7051 to H.R. 
+1520</amendment_docnum>
+<amendment_status_text>
+Considered by Senate.
+</amendment_status_text>
+<amendment_status_text>
+SA 7052 fell when SA 7051 fell.
+</amendment_status_text>
+</document>
+<document type="amendment_to_docnum">
+<docnum> S.Amdt. 7053</docnum> 
+<document_prefix>SA</document_prefix> 
+<document_num>7053</document_num> 
+<sponsor_name>Sen. Thune</sponsor_name> 
+<document_title><![CDATA[To improve the bill.]]></document_title> 
+<amendment_docnum>  Amendment to H.R. 1520</amendment_docnum>
+
+<amendment_status_text>
+Considered by Senate.
+</amendment_status_text>
+<amendment_status_text>
+SA 7053 (the instructions of the motion to refer) fell when cloture 
+invoked on the motion to concur in the House amendment to the Senate 
+amendment to H.R. 1520 in Senate.
+</amendment_status_text>
+</document>
+<document type="amendment_to_docnum">
+<docnum> S.Amdt. 7054</docnum> 
+<document_prefix>SA</document_prefix> 
+<document_num>7054</document_num> 
+<sponsor_name>Sen. Thune</sponsor_name> 
+<document_title><![CDATA[To improve the bill.]]></document_title> 
+<amendment_docnum> Amendment to S.Amdt. 7053 to H.R. 
+1520</amendment_docnum>
+<amendment_status_text>
+Considered by Senate.
+</amendment_status_text>
+<amendment_status_text>
+SA 7054 fell when SA 7053 fell.
+</amendment_status_text>
+</document>
+<document type="amendment_to_docnum">
+<docnum> S.Amdt. 7055</docnum> 
+<document_prefix>SA</document_prefix> 
+<document_num>7055</document_num> 
+<sponsor_name>Sen. Thune</sponsor_name> 
+<document_title><![CDATA[To improve the bill.]]></document_title> 
+<amendment_docnum> Amendment to S.Amdt. 7054 to H.R. 
+1520</amendment_docnum>
+<amendment_status_text>
+Considered by Senate.
+</amendment_status_text>
+<amendment_status_text>
+SA 7055 fell when SA 7054 fell.
+</amendment_status_text>
+</document>
+</amendment>
+</document>
+<document>
+<docnum> H.R. 1612</docnum> 
+<document_prefix>HR</document_prefix> 
+<document_num>1612</document_num> 
+<sponsor_name>Rep. Hill</sponsor_name> 
+<document_title><![CDATA[A bill to designate the Flatside-Bethune 
+Wilderness in the Ouachita National Forest, and for other purposes
+.]]></document_title> 
+
+<document_status_text> 
+Passed Senate without amendment by Unanimous Consent.
+</document_status_text>
+</document>
+<document>
+<docnum> H.R. 4284</docnum> 
+<document_prefix>HR</document_prefix> 
+<document_num>4284</document_num> 
+<sponsor_name>Rep. Leger Fernandez</sponsor_name> 
+<document_title><![CDATA[A bill to amend the Small Tract Act of 1983 to 
+authorize the Secretary of Agriculture to convey, without consideration, 
+certain cemeteries, and for other purposes.]]></document_title> 
+
+<document_status_text> 
+Senate Committee on Agriculture, Nutrition, and Forestry discharged by 
+Unanimous Consent.
+</document_status_text>
+<document_status_text> 
+Passed Senate without amendment by Unanimous Consent.
+</document_status_text>
+</document>
+<document>
+<docnum> H.R. 4463</docnum> 
+<document_prefix>HR</document_prefix> 
+<document_num>4463</document_num> 
+<sponsor_name>Rep. Norman</sponsor_name> 
+<document_title><![CDATA[A bill to amend the Catawba Indian Tribe of South 
+Carolina Land Claims Settlement Act of 1993.]]></document_title> 
+
+
+<document_status_text> 
+Passed Senate without amendment by Unanimous Consent.
+</document_status_text>
+</document>
+<document>
+<docnum> H.R. 6504</docnum> 
+<document_prefix>HR</document_prefix> 
+<document_num>6504</document_num> 
+<sponsor_name>Rep. Murphy</sponsor_name> 
+<document_title><![CDATA[An act to treat amounts received as a result of 
+the Texas Smokehouse Creek Fire and the Texas Windy Deuce Fire as qualified
+wildfire relief payments.]]></document_title> 
+
+<document_status_text> 
+Senate Committee on Finance discharged by Unanimous Consent.
+</document_status_text>
+<document_status_text> 
+Measure laid before Senate by unanimous consent.
+</document_status_text>
+<document_status_text> 
+Passed Senate with an amendment and an amendment to the Title by Unanimous 
+Consent.
+</document_status_text>
+
+<amendment>
+<document type="amendment_to_docnum">
+<docnum> S.Amdt. 7078</docnum> 
+<document_prefix>SA</document_prefix> 
+<document_num>7078</document_num> 
+<sponsor_name>Sen. Cruz</sponsor_name> 
+<document_title><![CDATA[In the nature of a substitute.]]></document_title>
+<amendment_docnum>  Amendment to H.R. 6504</amendment_docnum>
+
+<amendment_status_text>
+Amendment SA 7078 proposed by Senator Cruz.
+</amendment_status_text>
+<amendment_status_text>
+Amendment SA 7078 agreed to in Senate by Unanimous Consent.
+</amendment_status_text>
+</document>
+<document type="amendment_to_docnum">
+<docnum> S.Amdt. 7079</docnum> 
+<document_prefix>SA</document_prefix> 
+<document_num>7079</document_num> 
+<sponsor_name>Sen. Cruz</sponsor_name> 
+<document_title><![CDATA[To amend the title.]]></document_title> 
+<amendment_docnum>  Amendment to H.R. 6504</amendment_docnum>
+
+<amendment_status_text>
+Amendment SA 7079 proposed by Senator Cruz.
+</amendment_status_text>
+<amendment_status_text>
+Amendment SA 7079 agreed to in Senate by Unanimous Consent.
+</amendment_status_text>
+</document>
+</amendment>
+</document>
+<document>
+<docnum> H.R. 6869</docnum> 
+<document_prefix>HR</document_prefix> 
+<document_num>6869</document_num> 
+<sponsor_name>Rep. Leger Fernandez</sponsor_name> 
+<document_title><![CDATA[A bill to amend the Aamodt Litigation Settlement 
+Act to modify a provision relating to the extension of certain dates for 
+the completion of the Regional Water System, and for other purposes
+.]]></document_title> 
+<document_status_text> 
+Passed Senate without amendment by Unanimous Consent.
+</document_status_text>
+</document>
+<document>
+<docnum> H.R. 7618</docnum> 
+<document_prefix>HR</document_prefix> 
+<document_num>7618</document_num> 
+<sponsor_name>Rep. Kiggans</sponsor_name> 
+<document_title><![CDATA[A bill to amend title 54, United States Code, to 
+modify certain cost-sharing requirements for grant programs under the 
+American Battlefield Protection Program, and for other purposes
+.]]></document_title> 
+<document_status_text> 
+Passed Senate without amendment by Unanimous Consent.
+</document_status_text>
+</document>
+<document>
+<docnum> H.R. 7954</docnum> 
+<document_prefix>HR</document_prefix> 
+<document_num>7954</document_num> 
+<sponsor_name>Rep. Hurd</sponsor_name> 
+<document_title><![CDATA[A bill to assist Tribal governments in the 
+management of buffalo and buffalo habitat and the reestablishment of 
+buffalo on Indian land.]]></document_title> 
+
+<document_status_text> 
+Passed Senate without amendment by Unanimous Consent.
+</document_status_text>
+</document>
+<document>
+<docnum> H.R. 9237</docnum> 
+<document_prefix>HR</document_prefix> 
+<document_num>9237</document_num> 
+<sponsor_name>Rep. Bost</sponsor_name> 
+<document_title><![CDATA[A bill to amend titles 10 and 38, United States 
+Code, and other Federal laws, to improve benefits for veterans and the 
+administration of the Department of Veterans Affairs.]]></document_title> 
+
+<document_status_text> 
+Measure laid before Senate by unanimous consent.
+</document_status_text>
+<document_status_text> 
+Passed Senate with an amendment by Voice Vote.
+</document_status_text>
+
+<amendment>
+<document type="amendment_to_docnum">
+<docnum> S.Amdt. 7077</docnum> 
+<document_prefix>SA</document_prefix> 
+<document_num>7077</document_num> 
+<sponsor_name>Sen. Moran</sponsor_name> 
+<document_title><![CDATA[In the nature of a substitute.]]></document_title>
+<amendment_docnum>  Amendment to H.R. 9237</amendment_docnum>
+
+<amendment_status_text>
+Amendment SA 7077 proposed by Senator Moran.
+</amendment_status_text>
+<amendment_status_text>
+Amendment SA 7077 agreed to in Senate by Unanimous Consent.
+</amendment_status_text>
+</document>
+</amendment>
+</document>
+<document>
+<docnum> H.R. 9416</docnum> 
+<document_prefix>HR</document_prefix> 
+<document_num>9416</document_num> 
+<sponsor_name>Rep. Scott</sponsor_name> 
+<document_title><![CDATA[A bill to redesignate the Ocmulgee Mounds National
+Historical Park as the "Ocmulgee Mounds National Park", and for other 
+purposes.]]></document_title> 
+
+<document_status_text> 
+Passed Senate without amendment by Unanimous Consent.
+</document_status_text>
+</document>
+<document>
+<docnum> H.R. 9489</docnum> 
+<document_prefix>HR</document_prefix> 
+<document_num>9489</document_num> 
+<sponsor_name>Rep. Thompson</sponsor_name> 
+<document_title><![CDATA[A bill to amend the Internal Revenue Code of 1986 
+to extend the time period for the contribution of military death benefits 
+to Roth IRAs and Coverdell education savings accounts.]]></document_title> 
+
+<document_status_text> 
+Passed Senate without amendment by Unanimous Consent.
+</document_status_text>
+</document>
+<document>
+<docnum> H.R. 11270</docnum> 
+<document_prefix>HR</document_prefix> 
+<document_num>11270</document_num> 
+<sponsor_name>Rep. Thompson</sponsor_name> 
+<document_title><![CDATA[A bill to provide for the reform and continuation 
+of agricultural and other programs of the Department of Agriculture through
+fiscal year 2031, and for other purposes.]]></document_title> 
+
+<document_status_text> 
+Received in the Senate, read twice, under the order of 12/11/26.
+</document_status_text>
+<document_status_text> 
+Motion to proceed to consideration of measure made in Senate.
+</document_status_text>
+<document_status_text> 
+Cloture motion on the motion to proceed to the measure presented in Senate.
+</document_status_text>
+</document>
+<document>
+<docnum> H.Con.Res. 128</docnum> 
+<document_prefix>HC</document_prefix> 
+<document_num>128</document_num> 
+<sponsor_name>Rep. Newhouse</sponsor_name> 
+<document_title><![CDATA[A concurrent resolution providing for corrections 
+in the enrollment of H.R. 1520.]]></document_title> 
+
+
+<document_status_text> 
+Resolution agreed to in Senate without amendment by Unanimous Consent.
+</document_status_text>
+<document_status_text> 
+Message on Senate action sent to the House.
+</document_status_text>
+</document>
+<document>
+<docnum> S. 921</docnum> 
+<document_prefix>SN</document_prefix> 
+<document_num>921</document_num> 
+<sponsor_name>Sen. Banks</sponsor_name> 
+<document_title><![CDATA[A bill to direct the Secretary of Health and Human
+Services to issue guidance on whether hospital emergency departments should
+implement fentanyl testing as a routine procedure for patients experiencing
+an overdose, and for other purposes.]]></document_title> 
+<document_status_text> 
+Senate agreed to the House amendment to S. 921 by Unanimous Consent.
+</document_status_text>
+</document>
+<document>
+<docnum> S. 1262</docnum> 
+<document_prefix>SN</document_prefix> 
+<document_num>1262</document_num> 
+<sponsor_name>Sen. Johnson</sponsor_name> 
+<document_title><![CDATA[A bill to require the Secretary of Agriculture to 
+release a reversionary interest in certain land in the Black River State 
+Forest in Millston, Wisconsin, and for other purposes.]]></document_title> 
+
+<document_status_text> 
+Passed Senate without amendment by Unanimous Consent.
+</document_status_text>
+</document>
+<document>
+<docnum> S. 1954</docnum> 
+<document_prefix>SN</document_prefix> 
+<document_num>1954</document_num> 
+<sponsor_name>Sen. Lee</sponsor_name> 
+<document_title><![CDATA[A bill to improve the requirements for making a 
+determination of interchangeability of a biological product and its 
+reference product.]]></document_title> 
+
+<document_status_text> 
+Passed Senate with an amendment by Unanimous Consent.
+</document_status_text>
+<document_status_text> 
+Message on Senate action sent to the House.
+</document_status_text>
+</document>
+<document>
+<docnum> S. 3467</docnum> 
+<document_prefix>SN</document_prefix> 
+<document_num>3467</document_num> 
+<sponsor_name>Sen. Klobuchar</sponsor_name> 
+<document_title><![CDATA[A bill to reauthorize the Virginia Graeme Baker 
+Pool and Spa Safety Act, and for other purposes.]]></document_title> 
+
+
+<document_status_text> 
+Passed Senate with an amendment by Unanimous Consent.
+</document_status_text>
+</document>
+<document>
+<docnum> S. 3791</docnum> 
+<document_prefix>SN</document_prefix> 
+<document_num>3791</document_num> 
+<sponsor_name>Sen. Wicker</sponsor_name> 
+<document_title><![CDATA[A bill to reauthorize Regional Ocean Partnerships,
+and for other purposes.]]></document_title> 
+
+
+<document_status_text> 
+Passed Senate with an amendment by Unanimous Consent.
+</document_status_text>
+</document>
+<document>
+<docnum> S. 4109</docnum> 
+<document_prefix>SN</document_prefix> 
+<document_num>4109</document_num> 
+<sponsor_name>Sen. Reed</sponsor_name> 
+<document_title><![CDATA[A bill to reauthorize the Stem Cell Therapeutic 
+and Research Act of 2005, and for other purposes.]]></document_title> 
+
+
+<document_status_text> 
+Measure laid before Senate by unanimous consent.
+</document_status_text>
+<document_status_text> 
+The committee substitute withdrawn by Unanimous Consent.
+</document_status_text>
+<document_status_text> 
+Passed Senate with an amendment by Unanimous Consent.
+</document_status_text>
+<document_status_text> 
+Message on Senate action sent to the House.
+</document_status_text>
+
+<amendment>
+<document type="amendment_to_docnum">
+<docnum> S.Amdt. 7074</docnum> 
+<document_prefix>SA</document_prefix> 
+<document_num>7074</document_num> 
+<sponsor_name>Sen. Reed</sponsor_name> 
+<document_title><![CDATA[In the nature of a substitute.]]></document_title>
+<amendment_docnum>  Amendment to S. 4109</amendment_docnum>
+
+<amendment_status_text>
+Amendment SA 7074 proposed by Senator Reed.
+</amendment_status_text>
+<amendment_status_text>
+Amendment SA 7074 agreed to in Senate by Unanimous Consent.
+</amendment_status_text>
+</document>
+</amendment>
+</document>
+<document>
+<docnum> S. 4689</docnum> 
+<document_prefix>SN</document_prefix> 
+<document_num>4689</document_num> 
+<sponsor_name>Sen. Cassidy</sponsor_name> 
+<document_title><![CDATA[A bill to strengthen literacy outcomes for all 
+students, to amend the comprehensive literacy State development grant 
+program, and to ensure Federal accountability and investment in research, 
+teacher preparation, and evidence-based instruction aligned with the 
+science of reading.]]></document_title> 
+<document_status_text> 
+Measure laid before Senate by unanimous consent.
+</document_status_text>
+<document_status_text> 
+The committee substitute withdrawn by Unanimous Consent.
+</document_status_text>
+<document_status_text> 
+Passed Senate with an amendment by Unanimous Consent.
+</document_status_text>
+<document_status_text> 
+Message on Senate action sent to the House.
+</document_status_text>
+
+<amendment>
+<document type="amendment_to_docnum">
+<docnum> S.Amdt. 7075</docnum> 
+<document_prefix>SA</document_prefix> 
+<document_num>7075</document_num> 
+<sponsor_name>Sen. Cassidy</sponsor_name> 
+<document_title><![CDATA[In the nature of a substitute.]]></document_title>
+<amendment_docnum>  Amendment to S. 4689</amendment_docnum>
+
+<amendment_status_text>
+Amendment SA 7075 proposed by Senator Cassidy.
+</amendment_status_text>
+<amendment_status_text>
+Amendment SA 7075 agreed to in Senate by Unanimous Consent.
+</amendment_status_text>
+</document>
+</amendment>
+</document>
+<document>
+<docnum> S. 5948</docnum> 
+<document_prefix>SN</document_prefix> 
+<document_num>5948</document_num> 
+<sponsor_name>Sen. Capito</sponsor_name> 
+<document_title><![CDATA[A bill to amend the Toxic Substances Control Act 
+to extend the fee authority, and for other purposes.]]></document_title> 
+
+
+<document_status_text> 
+Introduced in the Senate, read twice, considered, read the third time, and 
+passed without amendment by Unanimous Consent.
+</document_status_text>
+</document>
+<document>
+<docnum> S.Res. 954</docnum> 
+<document_prefix>SE</document_prefix> 
+<document_num>954</document_num> 
+<sponsor_name>Sen. Blackburn</sponsor_name> 
+<document_title><![CDATA[A resolution recognizing the service and sacrifice
+of women veterans.]]></document_title> 
+
+
+<document_status_text> 
+Senate Committee on Veterans' Affairs discharged by Unanimous Consent.
+</document_status_text>
+<document_status_text> 
+Measure laid before Senate by unanimous consent.
+</document_status_text>
+<document_status_text> 
+Resolution agreed to in Senate without amendment and an amended preamble by
+Unanimous Consent.
+</document_status_text>
+
+<amendment>
+<document type="amendment_to_docnum">
+<docnum> S.Amdt. 7080</docnum> 
+<document_prefix>SA</document_prefix> 
+<document_num>7080</document_num> 
+<sponsor_name>Sen. Blackburn</sponsor_name> 
+<document_title><![CDATA[To amend the preamble.]]></document_title> 
+<amendment_docnum>  Amendment to S. Res. 954</amendment_docnum>
+
+<amendment_status_text>
+Amendment SA 7080 proposed by Senator Moreno for Senator Blackburn.
+</amendment_status_text>
+<amendment_status_text>
+Amendment SA 7080 agreed to in Senate by Unanimous Consent.
+</amendment_status_text>
+</document>
+</amendment>
+</document>
+<document>
+<docnum> S.Res. 1000</docnum> 
+<document_prefix>SE</document_prefix> 
+<document_num>1000</document_num> 
+<sponsor_name>Sen. Schiff</sponsor_name> 
+<document_title><![CDATA[A resolution designating November 17, 2026, as 
+"National Jackie the Bald Eagle Day".]]></document_title> 
+
+
+<document_status_text> 
+Submitted in the Senate, considered, and agreed to without amendment and 
+with a preamble by Unanimous Consent.
+</document_status_text>
+</document>
+</section><section type="executive_business">
+<section_title>Executive Business (Friday, December 11)</section_title>
+<document>
+<docnum> PN1472-1</docnum> 
+<document_prefix>PN</document_prefix> 
+<document_num>1472-1</document_num> 
+
+<document_title><![CDATA[295 nominations in the Coast Guard beginning with 
+Benjamin S. Aaronson and ending with Nicholas P. Zieser]]></document_title>
+
+
+<document_status_text> 
+Confirmed by the Senate by Voice Vote.
+</document_status_text>
+</document>
+<document>
+<docnum> PN1478</docnum> 
+<document_prefix>PN</document_prefix> 
+<document_num>1478</document_num> 
+
+<document_title><![CDATA[James Cody Hiland, of Arkansas, to be United 
+States Circuit Judge for the Eighth Circuit]]></document_title> 
+
+
+<document_status_text> 
+By unanimous consent agreement, mandatory quorum waived under Rule XXII.
+</document_status_text>
+<document_status_text> 
+Cloture invoked in Senate by Yea-Nay Vote. 51 - 41. Record Vote Number: 
+<vote_number>306</vote_number> 
+</document_status_text>
+<document_status_text> 
+Considered by Senate.
+</document_status_text>
+<document_status_text> 
+By unanimous consent agreement, vote to be determined.
+</document_status_text>
+</document>
+</section><section type="adjournment">
+<section_title>Adjournment</section_title>
+<content>By unanimous consent, on the request of Mr. Moreno, at 
+10:43 p.m., the Senate adjourned, under its order of today, until 
+3 p.m. on Monday, December 14, 2026.</content> 
+</section><last_updated>2026-12-12T03:35-05:00</last_updated></daily_senate_floor_activity>
