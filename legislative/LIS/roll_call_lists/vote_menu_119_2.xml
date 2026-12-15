@@ -4,6 +4,19 @@
   <congress_year>2026</congress_year>
   <votes>
     <vote>
+      <vote_number>00307</vote_number>
+      <vote_date>14-Dec</vote_date>
+      <issue>H.R. 11270</issue>
+      <question>On Cloture on the Motion to Proceed
+         </question>
+      <result>Agreed to</result>
+      <vote_tally>
+        <yeas>83</yeas>
+        <nays>6</nays>
+      </vote_tally>
+      <title>Motion to Invoke Cloture: Motion to Proceed to H.R. 11270; A bill to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.</title>
+    </vote>
+    <vote>
       <vote_number>00306</vote_number>
       <vote_date>11-Dec</vote_date>
       <issue>PN1478</issue>
