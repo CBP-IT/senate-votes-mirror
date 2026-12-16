@@ -4,6 +4,19 @@
   <congress_year>2026</congress_year>
   <votes>
     <vote>
+      <vote_number>00308</vote_number>
+      <vote_date>15-Dec</vote_date>
+      <issue>PN1478</issue>
+      <question>On the Nomination
+         </question>
+      <result>Confirmed</result>
+      <vote_tally>
+        <yeas>51</yeas>
+        <nays>47</nays>
+      </vote_tally>
+      <title>Confirmation: James Cody Hiland, of Arkansas, to be U.S. Circuit Judge for the Eighth Circuit</title>
+    </vote>
+    <vote>
       <vote_number>00307</vote_number>
       <vote_date>14-Dec</vote_date>
       <issue>H.R. 11270</issue>
