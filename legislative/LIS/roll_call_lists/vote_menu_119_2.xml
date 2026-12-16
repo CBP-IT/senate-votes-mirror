@@ -4,6 +4,19 @@
   <congress_year>2026</congress_year>
   <votes>
     <vote>
+      <vote_number>00309</vote_number>
+      <vote_date>16-Dec</vote_date>
+      <issue>PN1272-2</issue>
+      <question>On the Cloture Motion
+         </question>
+      <result>Agreed to</result>
+      <vote_tally>
+        <yeas>49</yeas>
+        <nays>47</nays>
+      </vote_tally>
+      <title>Motion to Invoke Cloture: Philip Axt to be U.S. District Judge for the District of North Dakota</title>
+    </vote>
+    <vote>
       <vote_number>00308</vote_number>
       <vote_date>15-Dec</vote_date>
       <issue>PN1478</issue>
