@@ -4,6 +4,19 @@
   <congress_year>2026</congress_year>
   <votes>
     <vote>
+      <vote_number>00312</vote_number>
+      <vote_date>16-Dec</vote_date>
+      <issue>PN1272-1</issue>
+      <question>On the Nomination
+         </question>
+      <result>Confirmed</result>
+      <vote_tally>
+        <yeas>50</yeas>
+        <nays>46</nays>
+      </vote_tally>
+      <title>Confirmation: Samuel D. Adkisson, of Tennessee, to be U.S. District Judge for the Eastern District of Tennessee</title>
+    </vote>
+    <vote>
       <vote_number>00311</vote_number>
       <vote_date>16-Dec</vote_date>
       <issue>PN1272-1</issue>
