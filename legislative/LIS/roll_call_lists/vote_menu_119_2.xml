@@ -4,6 +4,19 @@
   <congress_year>2026</congress_year>
   <votes>
     <vote>
+      <vote_number>00316</vote_number>
+      <vote_date>17-Dec</vote_date>
+      <issue>H.R. 185</issue>
+      <question>On Overriding the Veto
+         </question>
+      <result>Veto Overridden</result>
+      <vote_tally>
+        <yeas>98</yeas>
+        <nays>1</nays>
+      </vote_tally>
+      <title>Shall the bill H.R. 185 Pass, the Objections of the President of the United States to the Contrary Notwithstanding?; To amend the Epstein Files Transparency Act with respect to enforcement by an attorney general of a State, and for other purposes.</title>
+    </vote>
+    <vote>
       <vote_number>00315</vote_number>
       <vote_date>17-Dec</vote_date>
       <issue>H.R. 11270</issue>
