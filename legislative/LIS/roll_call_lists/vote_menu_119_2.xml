@@ -4,6 +4,19 @@
   <congress_year>2026</congress_year>
   <votes>
     <vote>
+      <vote_number>00314</vote_number>
+      <vote_date>16-Dec</vote_date>
+      <issue>PN1505-2</issue>
+      <question>On the Nomination
+         </question>
+      <result>Confirmed</result>
+      <vote_tally>
+        <yeas>49</yeas>
+        <nays>41</nays>
+      </vote_tally>
+      <title>Confirmation: William Grayson Lambert, of South Carolina, to be U.S. District Judge for the District of South Carolina</title>
+    </vote>
+    <vote>
       <vote_number>00313</vote_number>
       <vote_date>16-Dec</vote_date>
       <issue>PN1505-2</issue>
