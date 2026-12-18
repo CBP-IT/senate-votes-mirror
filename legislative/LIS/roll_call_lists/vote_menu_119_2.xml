@@ -4,6 +4,19 @@
   <congress_year>2026</congress_year>
   <votes>
     <vote>
+      <vote_number>00318</vote_number>
+      <vote_date>18-Dec</vote_date>
+      <issue>PN1429-5</issue>
+      <question>On the Cloture Motion
+         </question>
+      <result>Agreed to</result>
+      <vote_tally>
+        <yeas>52</yeas>
+        <nays>46</nays>
+      </vote_tally>
+      <title>Motion to Invoke Cloture: Joseph Patrick Falvey to be U.S. District Judge for the Northern District of Indiana</title>
+    </vote>
+    <vote>
       <vote_number>00317</vote_number>
       <vote_date>18-Dec</vote_date>
       <issue>H.R. 11270</issue>
