@@ -4,6 +4,19 @@
   <congress_year>2026</congress_year>
   <votes>
     <vote>
+      <vote_number>00321</vote_number>
+      <vote_date>18-Dec</vote_date>
+      <issue>PN1429-7</issue>
+      <question>On the Nomination
+         </question>
+      <result>Confirmed</result>
+      <vote_tally>
+        <yeas>49</yeas>
+        <nays>45</nays>
+      </vote_tally>
+      <title>Confirmation: Eric James Hamilton, of Nebraska, to be U.S. District Judge for the District of Nebraska</title>
+    </vote>
+    <vote>
       <vote_number>00320</vote_number>
       <vote_date>18-Dec</vote_date>
       <issue>PN1429-7</issue>
