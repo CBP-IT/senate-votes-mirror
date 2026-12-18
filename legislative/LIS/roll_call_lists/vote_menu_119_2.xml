@@ -4,6 +4,19 @@
   <congress_year>2026</congress_year>
   <votes>
     <vote>
+      <vote_number>00319</vote_number>
+      <vote_date>18-Dec</vote_date>
+      <issue>PN1429-5</issue>
+      <question>On the Nomination
+         </question>
+      <result>Confirmed</result>
+      <vote_tally>
+        <yeas>49</yeas>
+        <nays>41</nays>
+      </vote_tally>
+      <title>Confirmation: Joseph Patrick Falvey, of Indiana, to be U.S. District Judge for the Northern District of Indiana</title>
+    </vote>
+    <vote>
       <vote_number>00318</vote_number>
       <vote_date>18-Dec</vote_date>
       <issue>PN1429-5</issue>
