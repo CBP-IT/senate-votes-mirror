@@ -4,6 +4,19 @@
   <congress_year>2026</congress_year>
   <votes>
     <vote>
+      <vote_number>00317</vote_number>
+      <vote_date>18-Dec</vote_date>
+      <issue>H.R. 11270</issue>
+      <question>On Passage of the Bill
+         </question>
+      <result>Passed</result>
+      <vote_tally>
+        <yeas>88</yeas>
+        <nays>9</nays>
+      </vote_tally>
+      <title>H.R. 11270; A bill to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.</title>
+    </vote>
+    <vote>
       <vote_number>00316</vote_number>
       <vote_date>17-Dec</vote_date>
       <issue>H.R. 185</issue>
