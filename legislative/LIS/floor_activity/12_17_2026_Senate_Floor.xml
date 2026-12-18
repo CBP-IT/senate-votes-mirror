@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="UTF-8"?><daily_senate_floor_activity><congress>119</congress><session>2</session><title>Today's Senate Floor Activity</title><date>Thursday, December 17, 2026</date><date_iso_8601>2026-12-17</date_iso_8601><intro_text>The President pro tempore called the Senate to order at 10 a
+.m., the Chaplain offered a prayer, and the President pro tempore led the
+Senate in reciting the Pledge of Allegiance to the Flag of the United 
+States of America.</intro_text><section type="journal">
+<section_title>The Journal</section_title>
+<content>Pursuant to the order of yesterday, the Journal of the 
+proceedings of the Senate was deemed approved to date. </content>
+
+</section><section type="procedures_dispensed_with">
+<section_title>Certain Procedures Dispensed With</section_title>
+<content>Pursuant to the order of yesterday,
+the morning hour being deemed expired, and the times for the recognition 
+of the two leaders being reserved.</content>
+</section><section type="morning_business">
+<section_title>Transaction of Morning Business</section_title>
+<content>The following transactions of morning business occurred on today
+.</content>
+</section><section type="legislative_business">
+<section_title>Legislative Business (Thursday, December 
+17)</section_title>
+<document>
+<docnum> H.R. 185</docnum> 
+<document_prefix>HR</document_prefix> 
+<document_num>185</document_num> 
+<sponsor_name>Rep. McGovern</sponsor_name> 
+<document_title><![CDATA[To amend the Epstein Files Transparency Act with 
+respect to enforcement by an attorney general of a State, and for other 
+purposes.]]></document_title> 
+
+<document_status_text> 
+Veto message received in Senate. Ordered held at the desk.
+</document_status_text>
+<document_status_text> 
+Veto Message considered in Senate.
+</document_status_text>
+<document_status_text> 
+Passed Senate over veto by Yea-Nay Vote. 98 - 1. Record Vote Number: 
+<vote_number>316</vote_number> 
+</document_status_text>
+<document_status_text> 
+Message on Senate action sent to the House.
+</document_status_text>
+</document>
+<document>
+<docnum> H.R. 2290</docnum> 
+<document_prefix>HR</document_prefix> 
+<document_num>2290</document_num> 
+<sponsor_name>Rep. Dingell</sponsor_name> 
+<document_title><![CDATA[A bill to provide that the memorial to commemorate
+the sacrifice and service of the women who worked on the home front to 
+support the efforts of the United States military during World War II may 
+be located on the National Mall, and for other purposes
+.]]></document_title> 
+<document_status_text> 
+Message on House action received in Senate and at desk: House amendments to
+Senate amendments numbered 1 and 3.
+</document_status_text>
+<document_status_text> 
+Measure laid before Senate by unanimous consent.
+</document_status_text>
+<document_status_text> 
+Motion by Senator Thune to concur in the House amendments to Senate 
+amendments numbered 1 and 3 to H.R. 2290 made in Senate.
+</document_status_text>
+<document_status_text> 
+Cloture motion on the motion to concur in the House amendments to Senate 
+amendments numbered 1 and 3 to H.R. 2290 presented in Senate.
+</document_status_text>
+<document_status_text> 
+Motion by Senator Thune to concur in the House amendments to Senate 
+amendments numbered 1 and 3 to H.R. 2290 with an amendment (SA 7125) made 
+in Senate.
+</document_status_text>
+<document_status_text> 
+Motion by Senator Thune to refer to Senate Committee on Energy and Natural 
+Resources the House message to accompany H.R. 2290 with instructions to 
+report back forthwith with the following amendment (SA 7127) made in Senate
+
+</document_status_text>
+
+<amendment>
+<document type="amendment_to_docnum">
+<docnum> S.Amdt. 7125</docnum> 
+<document_prefix>SA</document_prefix> 
+<document_num>7125</document_num> 
+<sponsor_name>Sen. Thune</sponsor_name> 
+<document_title><![CDATA[To improve the bill.]]></document_title> 
+<amendment_docnum>  Amendment to H.R. 2290</amendment_docnum>
+
+<amendment_status_text>
+Amendment SA 7125 proposed by Senator Thune.
+</amendment_status_text>
+</document>
+<document type="amendment_to_docnum">
+<docnum> S.Amdt. 7126</docnum> 
+<document_prefix>SA</document_prefix> 
+<document_num>7126</document_num> 
+<sponsor_name>Sen. Thune</sponsor_name> 
+<document_title><![CDATA[To improve the bill.]]></document_title> 
+<amendment_docnum> Amendment to S.Amdt. 7125 to H.R. 
+2290</amendment_docnum>
+<amendment_status_text>
+Amendment SA 7126 proposed by Senator Thune to Amendment SA 7125.
+</amendment_status_text>
+</document>
+<document type="amendment_to_docnum">
+<docnum> S.Amdt. 7127</docnum> 
+<document_prefix>SA</document_prefix> 
+<document_num>7127</document_num> 
+<sponsor_name>Sen. Thune</sponsor_name> 
+<document_title><![CDATA[To improve the bill.]]></document_title> 
+<amendment_docnum>  Amendment to H.R. 2290</amendment_docnum>
+
+<amendment_status_text>
+Amendment SA 7127 proposed by Senator Thune.
+</amendment_status_text>
+</document>
+<document type="amendment_to_docnum">
+<docnum> S.Amdt. 7128</docnum> 
+<document_prefix>SA</document_prefix> 
+<document_num>7128</document_num> 
+<sponsor_name>Sen. Thune</sponsor_name> 
+<document_title><![CDATA[To improve the bill.]]></document_title> 
+<amendment_docnum> Amendment to S.Amdt. 7127 to H.R. 
+2290</amendment_docnum>
+<amendment_status_text>
+Amendment SA 7128 proposed by Senator Thune to Amendment SA 7127 (the 
+instructions of the motion to commit).
+</amendment_status_text>
+</document>
+<document type="amendment_to_docnum">
+<docnum> S.Amdt. 7129</docnum> 
+<document_prefix>SA</document_prefix> 
+<document_num>7129</document_num> 
+<sponsor_name>Sen. Thune</sponsor_name> 
+<document_title><![CDATA[To improve the bill.]]></document_title> 
+<amendment_docnum> Amendment to S.Amdt. 7128 to H.R. 
+2290</amendment_docnum>
+<amendment_status_text>
+Amendment SA 7129 proposed by Senator Thune to Amendment SA 7128.
+</amendment_status_text>
+</document>
+</amendment>
+</document>
+<document>
+<docnum> H.R. 2317</docnum> 
+<document_prefix>HR</document_prefix> 
+<document_num>2317</document_num> 
+<sponsor_name>Rep. Amodei</sponsor_name> 
+<document_title><![CDATA[A bill to provide for transfer of ownership of 
+certain Federal lands in northern Nevada, to authorize the disposal of 
+certain Federal lands in northern Nevada for economic development, to 
+promote conservation in northern Nevada, and for other purposes
+.]]></document_title> 
+<document_status_text> 
+Message on House action received in Senate and at desk: House amendment to 
+Senate amendment.
+</document_status_text>
+</document>
+<document>
+<docnum> H.R. 6685</docnum> 
+<document_prefix>HR</document_prefix> 
+<document_num>6685</document_num> 
+<sponsor_name>Rep. Finstad</sponsor_name> 
+<document_title><![CDATA[A bill to amend the Internal Revenue Code of 1986 
+to establish an exception for multiemployer plan participants to the 
+requirements for automatic enrollment.]]></document_title> 
+
+<document_status_text> 
+Senate Committee on Finance discharged by Unanimous Consent.
+</document_status_text>
+<document_status_text> 
+Passed Senate without amendment by Unanimous Consent.
+</document_status_text>
+<document_status_text> 
+Message on Senate action sent to the House.
+</document_status_text>
+</document>
+<document>
+<docnum> H.R. 6703</docnum> 
+<document_prefix>HR</document_prefix> 
+<document_num>6703</document_num> 
+<sponsor_name>Rep. Miller-Meeks</sponsor_name> 
+<document_title><![CDATA[A bill to ensure access to affordable health 
+insurance.]]></document_title> 
+
+
+<document_status_text> 
+Message on House action received in Senate and at desk: House amendments to
+Senate amendment.
+</document_status_text>
+<document_status_text> 
+Senate agreed to the House amendments to Senate amendment to H.R. 6703 by 
+Unanimous Consent.
+</document_status_text>
+</document>
+<document>
+<docnum> H.R. 11270</docnum> 
+<document_prefix>HR</document_prefix> 
+<document_num>11270</document_num> 
+<sponsor_name>Rep. Thompson</sponsor_name> 
+<document_title><![CDATA[A bill to provide for the reform and continuation 
+of agricultural and other programs of the Department of Agriculture through
+fiscal year 2031, and for other purposes.]]></document_title> 
+
+<document_status_text> 
+Considered by Senate (Message from the House considered).
+</document_status_text>
+<document_status_text> 
+Cloture invoked in Senate by Yea-Nay Vote. 92 - 7. Record Vote Number: 
+<vote_number>315</vote_number> 
+</document_status_text>
+<document_status_text> 
+Motion by Senator Thune to commit to Senate Committee on Agriculture, 
+Nutrition, and Forestry with instructions to report back forthwith with the
+following amendment (SA 7097) fell when cloture was invoked on the measure 
+in Senate.
+</document_status_text>
+
+<amendment>
+<document type="amendment_to_docnum">
+<docnum> S.Amdt. 7095</docnum> 
+<document_prefix>SA</document_prefix> 
+<document_num>7095</document_num> 
+<sponsor_name>Sen. Thune</sponsor_name> 
+<document_title><![CDATA[To improve the bill.]]></document_title> 
+<amendment_docnum>  Amendment to H.R. 11270</amendment_docnum>
+
+<amendment_status_text>
+Considered by Senate (Message from the House considered).
+</amendment_status_text>
+</document>
+<document type="amendment_to_docnum">
+<docnum> S.Amdt. 7096</docnum> 
+<document_prefix>SA</document_prefix> 
+<document_num>7096</document_num> 
+<sponsor_name>Sen. Thune</sponsor_name> 
+<document_title><![CDATA[To improve the bill.]]></document_title> 
+<amendment_docnum> Amendment to S.Amdt. 7095 to H.R. 
+11270</amendment_docnum>
+<amendment_status_text>
+Considered by Senate (Message from the House considered).
+</amendment_status_text>
+</document>
+<document type="amendment_to_docnum">
+<docnum> S.Amdt. 7097</docnum> 
+<document_prefix>SA</document_prefix> 
+<document_num>7097</document_num> 
+<sponsor_name>Sen. Thune</sponsor_name> 
+<document_title><![CDATA[To improve the bill.]]></document_title> 
+<amendment_docnum>  Amendment to H.R. 11270</amendment_docnum>
+
+<amendment_status_text>
+Considered by Senate (Message from the House considered).
+</amendment_status_text>
+<amendment_status_text>
+SA 7097 (the instructions of the motion to commit) fell when cloture 
+invoked on the measure.
+</amendment_status_text>
+</document>
+<document type="amendment_to_docnum">
+<docnum> S.Amdt. 7098</docnum> 
+<document_prefix>SA</document_prefix> 
+<document_num>7098</document_num> 
+<sponsor_name>Sen. Thune</sponsor_name> 
+<document_title><![CDATA[To improve the bill.]]></document_title> 
+<amendment_docnum> Amendment to S.Amdt. 7097 to H.R. 
+11270</amendment_docnum>
+<amendment_status_text>
+Considered by Senate (Message from the House considered).
+</amendment_status_text>
+<amendment_status_text>
+SA 7098 fell when SA 7097 (the instructions of the motion to commit) 
+fell.
+</amendment_status_text>
+</document>
+<document type="amendment_to_docnum">
+<docnum> S.Amdt. 7099</docnum> 
+<document_prefix>SA</document_prefix> 
+<document_num>7099</document_num> 
+<sponsor_name>Sen. Thune</sponsor_name> 
+<document_title><![CDATA[To improve the bill.]]></document_title> 
+<amendment_docnum> Amendment to S.Amdt. 7098 to H.R. 
+11270</amendment_docnum>
+<amendment_status_text>
+Considered by Senate (Message from the House considered).
+</amendment_status_text>
+<amendment_status_text>
+SA 7099 fell when SA 7098 fell.
+</amendment_status_text>
+</document>
+</amendment>
+</document>
+<document>
+<docnum> S. 1784</docnum> 
+<document_prefix>SN</document_prefix> 
+<document_num>1784</document_num> 
+<sponsor_name>Sen. Peters</sponsor_name> 
+<document_title><![CDATA[A bill to improve coordination of Federal efforts 
+to identify and mitigate health and national security risks through 
+maintaining a list of essential medicines, conducting a risk assessment of 
+essential medicine supply chains, and creating a monitoring system to map 
+essential medicine supply chains using data analytics.]]></document_title> 
+<document_status_text> 
+Senate Committee on Health, Education, Labor, and Pensions discharged by 
+Unanimous Consent.
+</document_status_text>
+<document_status_text> 
+Measure laid before Senate by unanimous consent.
+</document_status_text>
+<document_status_text> 
+Passed Senate with an amendment by Unanimous Consent.
+</document_status_text>
+
+<amendment>
+<document type="amendment_to_docnum">
+<docnum> S.Amdt. 7133</docnum> 
+<document_prefix>SA</document_prefix> 
+<document_num>7133</document_num> 
+<sponsor_name>Sen. Johnson</sponsor_name> 
+<document_title><![CDATA[In the nature of a substitute.]]></document_title>
+<amendment_docnum>  Amendment to S. 1784</amendment_docnum>
+
+<amendment_status_text>
+Amendment SA 7133 proposed by Senator Johnson.
+</amendment_status_text>
+<amendment_status_text>
+Amendment SA 7133 agreed to in Senate by Unanimous Consent.
+</amendment_status_text>
+</document>
+</amendment>
+</document>
+<document>
+<docnum> S. 1924</docnum> 
+<document_prefix>SN</document_prefix> 
+<document_num>1924</document_num> 
+<sponsor_name>Sen. Kennedy</sponsor_name> 
+<document_title><![CDATA[A bill to add suicide prevention resources to 
+school identification cards.]]></document_title> 
+
+
+<document_status_text> 
+Senate Committee on Health, Education, Labor, and Pensions discharged by 
+Unanimous Consent.
+</document_status_text>
+<document_status_text> 
+Measure laid before Senate by unanimous consent.
+</document_status_text>
+<document_status_text> 
+Passed Senate with an amendment by Voice Vote.
+</document_status_text>
+
+<amendment>
+<document type="amendment_to_docnum">
+<docnum> S.Amdt. 7132</docnum> 
+<document_prefix>SA</document_prefix> 
+<document_num>7132</document_num> 
+<sponsor_name>Sen. Kennedy</sponsor_name> 
+<document_title><![CDATA[In the nature of the substitute
+.]]></document_title> 
+<amendment_docnum>  Amendment to S. 1924</amendment_docnum>
+<amendment_status_text>
+Amendment SA 7132 proposed by Senator Kennedy.
+</amendment_status_text>
+<amendment_status_text>
+Amendment SA 7132 agreed to in Senate by Unanimous Consent.
+</amendment_status_text>
+</document>
+</amendment>
+</document>
+</section><section type="executive_business">
+<section_title>Executive Business (Thursday, December 17)</section_title>
+<document>
+<docnum> PN1429-2</docnum> 
+<document_prefix>PN</document_prefix> 
+<document_num>1429-2</document_num> 
+
+<document_title><![CDATA[Gregory Todd Butler, of Mississippi, to be United 
+States Circuit Judge for the Fifth Circuit]]></document_title> 
+
+
+<document_status_text> 
+Motion to proceed to executive session to consideration of nomination 
+agreed to in Senate by Voice Vote.
+</document_status_text>
+<document_status_text> 
+Cloture motion presented in Senate.
+</document_status_text>
+</document>
+</section><section type="adjournment">
+<section_title>Adjournment</section_title>
+<content>By unanimous consent, on the request of Mr. Rounds, at 
+11:00 p.m., the Senate adjourned, under its order of today, until 
+10 a.m. tomorrow.</content> 
+</section><last_updated>2026-12-18T03:35-05:00</last_updated></daily_senate_floor_activity>
