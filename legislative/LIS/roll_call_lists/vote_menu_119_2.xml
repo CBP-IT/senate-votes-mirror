@@ -4,6 +4,19 @@
   <congress_year>2026</congress_year>
   <votes>
     <vote>
+      <vote_number>00320</vote_number>
+      <vote_date>18-Dec</vote_date>
+      <issue>PN1429-7</issue>
+      <question>On the Cloture Motion
+         </question>
+      <result>Agreed to</result>
+      <vote_tally>
+        <yeas>52</yeas>
+        <nays>47</nays>
+      </vote_tally>
+      <title>Motion to Invoke Cloture: Eric James Hamilton to be U.S. District Judge for the District of Nebraska</title>
+    </vote>
+    <vote>
       <vote_number>00319</vote_number>
       <vote_date>18-Dec</vote_date>
       <issue>PN1429-5</issue>
