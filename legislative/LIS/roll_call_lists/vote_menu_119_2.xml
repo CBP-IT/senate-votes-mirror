@@ -4,6 +4,19 @@
   <congress_year>2026</congress_year>
   <votes>
     <vote>
+      <vote_number>00327</vote_number>
+      <vote_date>18-Dec</vote_date>
+      <issue>PN1429-8</issue>
+      <question>On the Cloture Motion
+         </question>
+      <result>Agreed to</result>
+      <vote_tally>
+        <yeas>51</yeas>
+        <nays>44</nays>
+      </vote_tally>
+      <title>Motion to Invoke Cloture: Brian S. Meyers to be U.S. District Judge for the Eastern District of North Carolina</title>
+    </vote>
+    <vote>
       <vote_number>00326</vote_number>
       <vote_date>18-Dec</vote_date>
       <issue>PN1505-3</issue>
