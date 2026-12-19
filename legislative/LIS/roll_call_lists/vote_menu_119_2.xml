@@ -4,6 +4,19 @@
   <congress_year>2026</congress_year>
   <votes>
     <vote>
+      <vote_number>00329</vote_number>
+      <vote_date>19-Dec</vote_date>
+      <issue>PN1505-3</issue>
+      <question>On the Nomination
+         </question>
+      <result>Confirmed</result>
+      <vote_tally>
+        <yeas>51</yeas>
+        <nays>45</nays>
+      </vote_tally>
+      <title>Confirmation: James P. Sullivan, of Texas, to be U.S. District Judge for the Western District of Texas</title>
+    </vote>
+    <vote>
       <vote_number>00328</vote_number>
       <vote_date>18-Dec</vote_date>
       <en_bloc>
