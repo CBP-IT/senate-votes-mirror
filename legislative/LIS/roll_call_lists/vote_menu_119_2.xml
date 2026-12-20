@@ -4,6 +4,19 @@
   <congress_year>2026</congress_year>
   <votes>
     <vote>
+      <vote_number>00335</vote_number>
+      <vote_date>20-Dec</vote_date>
+      <issue>PN1427</issue>
+      <question>On the Nomination
+         </question>
+      <result>Confirmed</result>
+      <vote_tally>
+        <yeas>51</yeas>
+        <nays>47</nays>
+      </vote_tally>
+      <title>Confirmation: Gary Lawkowski, of Virginia, to be General Counsel of the Office of the Director of National Intelligence</title>
+    </vote>
+    <vote>
       <vote_number>00334</vote_number>
       <vote_date>20-Dec</vote_date>
       <issue>PN1425</issue>
