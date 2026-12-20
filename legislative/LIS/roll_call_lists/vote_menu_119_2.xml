@@ -4,6 +4,19 @@
   <congress_year>2026</congress_year>
   <votes>
     <vote>
+      <vote_number>00333</vote_number>
+      <vote_date>20-Dec</vote_date>
+      <issue>S. 4668</issue>
+      <question>On the Motion
+         </question>
+      <result>Agreed to</result>
+      <vote_tally>
+        <yeas>71</yeas>
+        <nays>27</nays>
+      </vote_tally>
+      <title>Motion to Concur in the House Amendments to S. 4668; A bill to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.</title>
+    </vote>
+    <vote>
       <vote_number>00332</vote_number>
       <vote_date>20-Dec</vote_date>
       <issue>S. 4668</issue>
