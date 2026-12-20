@@ -4,6 +4,19 @@
   <congress_year>2026</congress_year>
   <votes>
     <vote>
+      <vote_number>00330</vote_number>
+      <vote_date>19-Dec</vote_date>
+      <issue>PN1429-8</issue>
+      <question>On the Nomination
+         </question>
+      <result>Confirmed</result>
+      <vote_tally>
+        <yeas>51</yeas>
+        <nays>47</nays>
+      </vote_tally>
+      <title>Confirmation: Brian S. Meyers, of North Carolina, to be U.S. District Judge for the Eastern District of North Carolina</title>
+    </vote>
+    <vote>
       <vote_number>00329</vote_number>
       <vote_date>19-Dec</vote_date>
       <issue>PN1505-3</issue>
