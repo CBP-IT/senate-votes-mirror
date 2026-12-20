@@ -4,6 +4,32 @@
   <congress_year>2026</congress_year>
   <votes>
     <vote>
+      <vote_number>00339</vote_number>
+      <vote_date>20-Dec</vote_date>
+      <issue>S. 1353</issue>
+      <question>On the Motion
+         </question>
+      <result>Agreed to</result>
+      <vote_tally>
+        <yeas>73</yeas>
+        <nays>25</nays>
+      </vote_tally>
+      <title>Motion to Concur in the House Amendment to S. 1353; A bill to extend the authority for modifications to the Second Division Memorial in the District of Columbia.</title>
+    </vote>
+    <vote>
+      <vote_number>00338</vote_number>
+      <vote_date>20-Dec</vote_date>
+      <issue>PN1429-2</issue>
+      <question>On the Nomination
+         </question>
+      <result>Confirmed</result>
+      <vote_tally>
+        <yeas>51</yeas>
+        <nays>47</nays>
+      </vote_tally>
+      <title>Confirmation: Gregory Todd Butler, of Mississippi, to be U.S. Circuit Judge for the Fifth Circuit</title>
+    </vote>
+    <vote>
       <vote_number>00337</vote_number>
       <vote_date>20-Dec</vote_date>
       <issue>PN1022-24</issue>
