@@ -4,6 +4,19 @@
   <congress_year>2026</congress_year>
   <votes>
     <vote>
+      <vote_number>00336</vote_number>
+      <vote_date>20-Dec</vote_date>
+      <issue>PN1479-9</issue>
+      <question>On the Nomination
+         </question>
+      <result>Confirmed</result>
+      <vote_tally>
+        <yeas>51</yeas>
+        <nays>47</nays>
+      </vote_tally>
+      <title>Confirmation: Peter A. Feldman, of the District of Columbia, to be a Commissioner of the Consumer Product Safety Commission</title>
+    </vote>
+    <vote>
       <vote_number>00335</vote_number>
       <vote_date>20-Dec</vote_date>
       <issue>PN1427</issue>
