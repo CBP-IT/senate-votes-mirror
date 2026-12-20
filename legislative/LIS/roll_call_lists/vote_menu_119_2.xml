@@ -4,6 +4,19 @@
   <congress_year>2026</congress_year>
   <votes>
     <vote>
+      <vote_number>00337</vote_number>
+      <vote_date>20-Dec</vote_date>
+      <issue>PN1022-24</issue>
+      <question>On the Nomination
+         </question>
+      <result>Rejected</result>
+      <vote_tally>
+        <yeas>44</yeas>
+        <nays>54</nays>
+      </vote_tally>
+      <title>Confirmation: Nathaniel Morris, of Kentucky, to be Ambassador of the United States of America to the Republic of Colombia</title>
+    </vote>
+    <vote>
       <vote_number>00336</vote_number>
       <vote_date>20-Dec</vote_date>
       <issue>PN1479-9</issue>
