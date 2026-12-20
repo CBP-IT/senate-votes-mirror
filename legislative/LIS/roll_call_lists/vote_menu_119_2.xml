@@ -4,6 +4,19 @@
   <congress_year>2026</congress_year>
   <votes>
     <vote>
+      <vote_number>00334</vote_number>
+      <vote_date>20-Dec</vote_date>
+      <issue>PN1425</issue>
+      <question>On the Nomination
+         </question>
+      <result>Rejected</result>
+      <vote_tally>
+        <yeas>47</yeas>
+        <nays>51</nays>
+      </vote_tally>
+      <title>Confirmation: Christopher Mufarrige, of Texas, to be a Federal Trade Commissioner</title>
+    </vote>
+    <vote>
       <vote_number>00333</vote_number>
       <vote_date>20-Dec</vote_date>
       <issue>S. 4668</issue>
