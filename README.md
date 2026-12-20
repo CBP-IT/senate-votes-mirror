@@ -9,8 +9,10 @@ reads the current Congress's vote lists, fetches only votes it doesn't have yet,
 2 seconds, and commits them. Each run it also copies the Senate's floor schedule box
 (`legislative/schedule/floor_schedule.htm`, the plan for its next day in session) and the
 Senate's daily floor activity files for the last 4 days
-(`legislative/LIS/floor_activity/MM_DD_YYYY_Senate_Floor.xml`, everything it acted on that day). The files are
-the Senate's public record, unchanged.
+(`legislative/LIS/floor_activity/MM_DD_YYYY_Senate_Floor.xml`, everything it acted on that day). It also copies Senate committee sites that turn our server away (today the Banking
+Committee's): their hearing lists, hearing pages from the last 90 days and the PDFs on them
+(testimony, statements), under `legislative/committees/<site>/<path>` (`committees.py`). The files are
+the Senate's public record, unchanged, except that scripts and styles are dropped from the pages.
 
 **Why it exists:** senate.gov turns away requests from Capitol SITREP's server (in Europe) and
 from Cloudflare, but answers GitHub. The server reads these files from

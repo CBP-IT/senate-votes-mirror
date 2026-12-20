@@ -79,4 +79,8 @@ for back in 0 1 2 3; do
   fa="legislative/LIS/floor_activity/${d}_Senate_Floor.xml"
   get "https://www.senate.gov/$fa" "$fa.new" "<daily_senate_floor_activity" && mv "$fa.new" "$fa" || rm -f "$fa.new"
 done
+# Senate committee sites that turn away the Capitol SITREP server (the Banking Committee's, since
+# Dec. 2026): their hearing lists, recent hearing pages and the PDFs on them (committees.py).
+# Never stops the vote mirror: a problem there is only logged.
+python3 committees.py || echo "Committee mirror had a problem; the votes above are unaffected."
 date -u +%FT%TZ > last-checked.txt
