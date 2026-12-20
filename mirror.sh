@@ -3,7 +3,8 @@
 # same paths senate.gov uses, so the Capitol SITREP server (which senate.gov turns away) can
 # read them from GitHub instead. Runs on GitHub Actions every 10 minutes.
 #
-# Polite by design: it reads the vote list for the current Congress (2 small files), then
+# Polite by design: it reads the vote list for the current Congress (2 small files; 3 for the
+# first 10 days of a new Congress), then
 # fetches only votes it doesn't have yet, one at a time, 2 seconds apart, at most MAX per run.
 # It also copies the Senate's floor schedule box (one small page: its next day in session) and
 # the daily floor activity files for the last few days (4 small XML files).
@@ -17,7 +18,13 @@ year=$(date -u +%Y)
 congress=${CONGRESS:-$(( (year - 1789) / 2 + 1 ))}
 first_year=$(( 1789 + (congress - 1) * 2 ))
 refused=0
-sessions="1"; [ "$year" -gt "$first_year" ] && sessions="2 1"  # current session first, so new votes never wait behind backfill
+sessions="$congress:1"; [ "$year" -gt "$first_year" ] && sessions="$congress:2 $congress:1"  # current session first, so new votes never wait behind backfill
+# The outgoing Congress can still vote until noon on Jan 3 (it did in 2013 and 2021), but from
+# Jan 1 the year says "new Congress". So for Jan 1 to 10 of a new Congress, keep reading the old
+# one's last session too (engine audit, Dec. 20, 2026, finding 11).
+if [ -z "${CONGRESS:-}" ] && [ "$year" = "$first_year" ] && [ "$(date -u +%m)" = 01 ] && [ "$((10#$(date -u +%d)))" -le 10 ]; then
+  sessions="$sessions $((congress - 1)):2"
+fi
 
 get() { # url, out-file. Writes only a real XML answer; returns non-zero otherwise.
   [ "$refused" = 1 ] && return 1  # senate.gov already said slow down this run: ask for nothing more
@@ -32,7 +39,8 @@ get() { # url, out-file. Writes only a real XML answer; returns non-zero otherwi
 }
 
 fetched=0
-for s in $sessions; do
+for cs in $sessions; do
+  congress=${cs%:*} s=${cs#*:}
   menu="legislative/LIS/roll_call_lists/vote_menu_${congress}_${s}.xml"
   if ! get "$BASE/roll_call_lists/vote_menu_${congress}_${s}.xml" "$menu.new" "<vote_summary"; then
     echo "No vote list yet for the ${congress}th Congress, session $s."; continue
